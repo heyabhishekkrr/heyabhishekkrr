@@ -2,7 +2,7 @@
 - 👀 I’m interested in Technology.
 - 🌱 I’m currently learning MERN stack.
 - 💞️ I’m looking to collaborate on Expert
-- 📫 How to reach me at email abhishek@sortty.click
+- 📫 How to reach me at email abhishek@codeverseteam.in
 
 <!---
 heyabhishekkrr/heyabhishekkrr is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
